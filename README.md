@@ -101,7 +101,7 @@ View the predicted news category with exact confidence scores.
 
 Explore the full probability distribution via an interactive Donut Chart.
 
-##👨‍💻 Author
+## 👨‍💻 Author
 Yaarob Alhamamreh - GitHub: @yaarob-alhamamreh0
 
 Focus: Artificial Intelligence & Deep Learning Engineering
