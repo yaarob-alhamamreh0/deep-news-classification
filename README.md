@@ -16,7 +16,6 @@ An end-to-end Deep Learning and Natural Language Processing (NLP) system designe
 - [Dataset Details](#-dataset-details)
 - [Performance & Results](#-performance--results)
 - [Project Structure](#-project-structure)
-- [Getting Started & Installation](#-getting-started--installation)
 - [Web Application Demo](#-web-application-demo)
 - [Author](#-author)
 
@@ -91,7 +90,18 @@ The model is trained on the benchmark **AG News Dataset** (`SetFit/ag_news` via 
 ├── tokenizer.pkl              # Saved Keras Tokenizer vocabulary
 ├── requirements.txt           # Project dependencies and libraries
 └── README.md                  # Detailed project documentation
+----
 
+💻 Web Application Demo
+The web app allows users to:
 
+Paste any custom news text or choose from predefined instant samples.
 
+View the predicted news category with exact confidence scores.
 
+Explore the full probability distribution via an interactive Donut Chart.
+
+👨‍💻 Author
+Yaarob Alhamamreh - GitHub: @yaarob-alhamamreh0
+
+Focus: Artificial Intelligence & Deep Learning Engineering
