@@ -83,14 +83,15 @@ The model is trained on the benchmark **AG News Dataset** (`SetFit/ag_news` via 
 
 ## 📁 Project Structure
 
-```text
 ├── app.py                     # Streamlit web application with interactive UI
 ├── proj.ipynb                 # Jupyter Notebook for data prep, training & evaluation
 ├── ag_news_model.keras        # Serialized trained Bidirectional LSTM model
 ├── tokenizer.pkl              # Saved Keras Tokenizer vocabulary
 ├── requirements.txt           # Project dependencies and libraries
 └── README.md                  # Detailed project documentation
-----
+---
+
+
 
 💻 Web Application Demo
 The web app allows users to:
