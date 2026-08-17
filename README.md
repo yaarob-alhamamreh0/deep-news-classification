@@ -92,8 +92,7 @@ The model is trained on the benchmark **AG News Dataset** (`SetFit/ag_news` via 
 └── README.md                  # Detailed project documentation
 ```
 
-##💻 Web Application Demo
-
+## 💻 Web Application Demo
 The web app allows users to:
 
 Paste any custom news text or choose from predefined instant samples.
