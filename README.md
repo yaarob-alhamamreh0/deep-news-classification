@@ -92,7 +92,8 @@ The model is trained on the benchmark **AG News Dataset** (`SetFit/ag_news` via 
 └── README.md                  # Detailed project documentation
 ```
 
-💻 Web Application Demo
+##💻 Web Application Demo
+
 The web app allows users to:
 
 Paste any custom news text or choose from predefined instant samples.
@@ -101,7 +102,7 @@ View the predicted news category with exact confidence scores.
 
 Explore the full probability distribution via an interactive Donut Chart.
 
-👨‍💻 Author
+##👨‍💻 Author
 Yaarob Alhamamreh - GitHub: @yaarob-alhamamreh0
 
 Focus: Artificial Intelligence & Deep Learning Engineering
