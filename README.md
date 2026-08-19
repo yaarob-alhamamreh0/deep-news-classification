@@ -4,7 +4,7 @@
 [![TensorFlow 2.x](https://img.shields.io/badge/TensorFlow-2.x-orange.svg?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 An end-to-end Deep Learning and Natural Language Processing (NLP) system designed to automatically classify unstructured news headlines and articles into four predefined categories: **World**, **Sports**, **Business**, and **Sci/Tech**. The project features a trained **Bidirectional LSTM** architecture and an interactive, real-time web application built with **Streamlit** and **Plotly**.
 
 ---
