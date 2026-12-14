@@ -133,7 +133,7 @@ source venv/bin/activate
 Run the Web Application
 Open your browser at http://127.0.0.1:8000 to access the dashboard.
 
-👨‍💻 Author
+##👨‍💻 Author
 Yaarob Alhamamreh
 
 GitHub: @yaarob-alhamamreh0
